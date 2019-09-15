@@ -42,3 +42,11 @@ function examplePromofunction(basketItems, itemsDb) {
 ```
 
 Each promotion function is applied consecutively and the deductions returned by them are summed to arrive at the final discount.
+
+So we end up with something that looks like:
+```
+{
+  products: [{ product 1 }, { product 2 }, { product N } ],
+  promotions: [function () {// promo function 1 }, function () {// promo function 2 }, function () {// promo function N }]
+}
+```
